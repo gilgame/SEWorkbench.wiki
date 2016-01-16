@@ -1,5 +1,3 @@
-# References
-
 References in Workbench allow developers to reuse code from other scripts. This is useful for developers who create separate programs that will partially share the same code, similar to how class libraries work in C#.
 
 
