@@ -1,7 +1,7 @@
 References in Workbench allow developers to reuse code from other scripts. This is useful for developers who create separate programs that will partially share the same code, similar to how class libraries work in C#.
 
 
-# Adding a Reference
+### Adding a Reference
 
 1. To add a reference, right click on References in the project explorer and click Add -> Reference.
 2. When the Add Reference dialog appears, click Browse to open the file you wish to add and click Add.
