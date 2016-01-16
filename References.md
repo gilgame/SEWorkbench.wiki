@@ -20,4 +20,4 @@ void Main(string argument)
 }
 ```
 
-Where ReferenceName equals the name of the Reference you just added to the project. This name must be exact and is case sensitive.
+Where ReferenceName equals the name of the Reference you just added to the project. This name must be exact and is case sensitive. Auto-Completion for the imported reference will be updated when the file is saved.
