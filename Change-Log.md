@@ -1,0 +1,1 @@
+The change log is available [here](https://github.com/gilgame/SEWorkbench/blob/master/Src/changelog.txt).
