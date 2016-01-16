@@ -11,7 +11,7 @@ References in Workbench allow developers to reuse code from other scripts. This 
 
 Now that a reference has been added, you will need to import it into your script. This is done using a fake preprocessor directive, "#import"
 
-'''csharp
+```csharp
 #import ReferenceName
 
 void Main(string argument)
