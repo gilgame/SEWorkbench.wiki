@@ -45,4 +45,32 @@ Keyboard shortcuts in Workbench are used to perform certain functions without ha
         <td>Alt + F4</td>
         <td>Close Workbench.</td>
     </tr>
+    <tr>
+        <td>Ctrl + Z</td>
+        <td>Undo the last change.</td>
+    </tr>
+    <tr>
+        <td>Ctrl + Y</td>
+        <td>Redo the last change.</td>
+    </tr>
+    <tr>
+        <td>Ctrl + X</td>
+        <td>Cut the selected text to clipboard.</td>
+    </tr>
+    <tr>
+        <td>Ctrl + C</td>
+        <td>Copy the sleected text to clipboard.</td>
+    </tr>
+    <tr>
+        <td>Ctrl + V</td>
+        <td>Paste text from clipboard.</td>
+    </tr>
+    <tr>
+        <td>Delete</td>
+        <td>Dlete the sleected text.</td>
+    </tr>
+    <tr>
+        <td>Ctrl + A</td>
+        <td>Selected all text.</td>
+    </tr>
 </table>
