@@ -1,0 +1,1 @@
+The classes explorer is a reference tool for developers that allows them to browse types and members from the Space Engineers API that are available to in-game programs.
