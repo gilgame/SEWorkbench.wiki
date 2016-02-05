@@ -30,6 +30,10 @@ Keyboard shortcuts in Workbench are used to perform certain functions without ha
         <td>Refresh auto-completion.</td>
     </tr>
     <tr>
+        <td>Ctrl + Shift + K</td>
+        <td>Remove trailing whitespace.</td>
+    </tr>
+    <tr>
         <td>F5</td>
         <td>Run the currently open script.</td>
     </tr>
