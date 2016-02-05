@@ -74,6 +74,10 @@ Keyboard shortcuts in Workbench are used to perform certain functions without ha
         <td>Dlete the sleected text.</td>
     </tr>
     <tr>
+        <td>Ctrl + D</td>
+        <td>Delete line.</td>
+    </tr>
+    <tr>
         <td>Ctrl + A</td>
         <td>Selected all text.</td>
     </tr>
