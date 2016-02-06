@@ -71,7 +71,7 @@ Keyboard shortcuts in Workbench are used to perform certain functions without ha
     </tr>
     <tr>
         <td>Delete</td>
-        <td>Dlete the sleected text.</td>
+        <td>Dlete the selected text.</td>
     </tr>
     <tr>
         <td>Ctrl + D</td>
