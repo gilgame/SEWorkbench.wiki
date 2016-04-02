@@ -79,6 +79,6 @@ Keyboard shortcuts in Workbench are used to perform certain functions without ha
     </tr>
     <tr>
         <td>Ctrl + A</td>
-        <td>Selected all text.</td>
+        <td>Select all text.</td>
     </tr>
 </table>
